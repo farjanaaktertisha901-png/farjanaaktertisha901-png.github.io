@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farjana Akter Tisha</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Poppins:wght@400;500&display=swap">
+<style>
+:root{--bg:#fbf6f0;--fg:#2a1520;--soft:#6d5560;--line:#e4d3c4;--maroon:#7a1f3d;--gold:#b98a2e;--rose:#b8617a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 Poppins,system-ui,sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+a{color:var(--maroon);text-underline-offset:4px}
+.hero{background:linear-gradient(135deg,#4d1027,#8b3451);color:#fff8f0;padding:20px 0 56px;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+nav a{color:#f3d9a4;text-decoration:none}
+.top{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding-top:48px}
+h1{font-size:clamp(2.7rem,8vw,4.8rem)}
+.slogan{font:italic 500 1.3rem "Playfair Display",Georgia,serif;color:#f3d9a4;margin:0 0 12px}
+.roles{height:2em;overflow:hidden;font-size:1.15rem;margin:16px 0}
+.roles span{display:block;height:2em;animation:roll 9s infinite}
+@keyframes roll{0%,27%{transform:translateY(0)}33%,60%{transform:translateY(-100%)}66%,93%{transform:translateY(-200%)}100%{transform:translateY(0)}}
+.photo{position:relative;width:100%;max-width:360px;justify-self:center}
+.photo img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 16px 16px;border:3px solid #e3bd6b}
+.bangles{position:absolute;width:62%;right:-18%;bottom:-12%;animation:spin 24s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero .bangles circle{stroke-width:14}
+section{padding-top:56px}
+h2{font-size:2rem;color:var(--maroon);padding-bottom:12px;border-bottom:2px solid var(--line)}
+.row{display:grid;grid-template-columns:180px 1fr;gap:20px;padding:22px 12px;border-bottom:1px solid var(--line);transition:transform .25s,background .25s}
+.row:hover{transform:translateX(8px);background:#fff}
+.row p{margin:6px 0 0}
+.row .when{margin:0;color:var(--gold);font-weight:500;font-size:14px}
+@supports (animation-timeline:view()){.row{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}}
+@keyframes rise{from{opacity:.2;translate:0 30px}}
+footer{padding:48px 20px;text-align:center;color:var(--soft)}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr);text-align:center}.photo{max-width:270px}.row{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav><a href="#work">Work</a><a href="#research">Research</a><a href="#writing">Writing</a><a href="#connect">Connect</a></nav>
+<div class="top"><div>
+<p class="slogan">Wear Your Elegance</p>
+<h1>Farjana Akter Tisha</h1>
+<div class="roles"><span>Founder of Fashion Rova</span><span>Accounting Student</span><span>Bengali Content Creator</span></div>
+</div>
+<div class="photo"><img src="photo.jpg" alt="Farjana Akter Tisha"><svg class="bangles" viewBox="20 20 350 340" aria-hidden="true"><g><circle cx="150" cy="150" r="112" fill="none" stroke="var(--maroon)" stroke-width="20"/><circle cx="150" cy="150" r="112" fill="none" stroke="var(--bg)" stroke-width="20" stroke-dasharray="1.5 7" opacity=".55"/></g><g><circle cx="258" cy="188" r="92" fill="none" stroke="var(--gold)" stroke-width="20"/><circle cx="258" cy="188" r="92" fill="none" stroke="var(--bg)" stroke-width="20" stroke-dasharray="1.5 7" opacity=".55"/></g><g><circle cx="176" cy="268" r="76" fill="none" stroke="var(--rose)" stroke-width="20"/><circle cx="176" cy="268" r="76" fill="none" stroke="var(--bg)" stroke-width="20" stroke-dasharray="1.5 7" opacity=".55"/></g></svg></div>
+</div></div></header>
+<main class="wrap">
+<section id="work"><h2>Work</h2>
+<article class="row"><p class="when">Founder</p><div><h3>Fashion Rova</h3><p>A handmade accessories and jewelry business in Dhaka: thread bangles, clay jewelry and gift combos. Wear Your Elegance.</p><p><a href="https://www.facebook.com/share/1HaSDA8VB1/">Facebook</a> &nbsp; <a href="https://www.instagram.com/fashi.rova">Instagram</a></p></div></article>
+<article class="row"><p class="when">Team Leader</p><div><h3>ThinkMind AI</h3><p>Presented “AI: Blessing or Curse?” in Bengali as Team Leader.</p></div></article>
+<article class="row"><p class="when">Ambassador</p><div><h3>Career Lighthouse AI</h3><p>Ambassador for an education organization based in Hong Kong.</p></div></article>
+<article class="row"><p class="when">Project</p><div><h3>Atomic Day</h3><p>A gamified habit-building app I built on Base44.</p></div></article>
+</section>
+
+<section id="research"><h2>Study and research</h2>
+<article class="row"><p class="when">Since August 2023</p><div><h3>Accounting Honours</h3><p>National University, Bangladesh. Dhaka Mohanagar Mohila College.</p></div></article>
+<article class="row"><p class="when">Manuscript in progress</p><div><h3>From Luca Pacioli to Artificial Intelligence</h3><p>Is the fundamental logic of double-entry accounting changing? A review of the question from manual books to AI systems.</p></div></article>
+<article class="row"><p class="when">Research proposal</p><div><h3>AI adoption among informal entrepreneurs</h3><p>A study proposal, written in Bengali, about informal entrepreneurs in Bangladesh.</p></div></article>
+</section>
+
+<section id="writing"><h2>Writing and video</h2>
+<article class="row"><p class="when">Quora</p><div><h3>Psychology and self-help in Bengali</h3><p>Posts on mobile addiction, healthy habits, motivation and discipline, and ideas from George Orwell’s <i>1984</i>.</p></div></article>
+<article class="row"><p class="when">Short videos</p><div><h3>Money and psychology reels</h3><p>Bengali reels on why money runs out before the month ends and how to hold on to it.</p></div></article>
+</section>
+
+<section id="connect"><h2>Connect</h2>
+<article class="row"><p class="when">Research ID</p><div><h3>ORCID</h3><p><a href="https://orcid.org/0009-0009-0696-9879">0009-0009-0696-9879</a></p></div></article>
+<article class="row"><p class="when">Business</p><div><h3>Fashion Rova on Facebook</h3><p><a href="https://www.facebook.com/share/1HaSDA8VB1/">Send a message</a></p></div></article>
+</section>
+</main>
+<footer>Farjana Akter Tisha, Dhaka</footer>
+</body>
+</html>
